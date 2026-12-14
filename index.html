@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="en" data-accent="electric">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gaurav Kumar – Frontend Developer</title>
+  <meta name="description"
+    content="Portfolio of Gaurav Kumar, a frontend developer building responsive, accessible websites and web apps." />
+  <meta name="theme-color" content="#08080d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/style/bootstrap.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body id="top">
+  <div id="container">
+    <!-- <header> -->
+    <header id="header">
+      <div class="container">
+        <div class="inner-wrapper">
+          <a class="logo d" href="#top">Gaurav<span>.</span>Kumar</a>
+          <nav id="main-navigation" aria-label="Main">
+            <ul class="menu" id="main-menu">
+              <li><a href="#work">Work</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li>
+                <a class="btn btn--sun btn--sm" href="#contact">Let’s talk</a>
+              </li>
+            </ul>
+            <button type="button" class="menu-toggle" aria-controls="main-menu" aria-expanded="false"
+              aria-label="Open menu"><span></span><span></span></button>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- </header>  -->
+
+    <!-- <hero-screen> banner + ticker fill the first screen -->
+    <section class="hero-screen">
+      <!-- <banner>  -->
+      <div id="banner">
+        <div class="container">
+          <div class="row align-items-center row-gap-5">
+            <div class="col-lg-7">
+              <span class="eyebrow"><i class="status-dot"></i>Available for new projects</span>
+              <h1>
+                Frontend <span class="shape shape--violet" aria-hidden="true"><i class="a"></i><i class="b"></i></span>
+                developer<br />building
+                <span class="shape shape--coral" aria-hidden="true"><i class="a"></i><i class="b"></i></span> <span
+                  class="grad-text">interfaces</span><br />that feel alive.
+              </h1>
+              <p class="hero__lead">
+                I’m Gaurav Kumar. For the last 3 years I’ve been shipping fast,
+                accessible, responsive websites and web apps for clients and growing teams.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--violet" href="#work">View my work</a>
+                <a class="btn btn--ghost" href="./assets/PDF/Gaurav_Kumar_Resume.pdf" download>Download CV</a>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="cards">
+                <a class="code-card" href="#about" aria-label="About Gaurav Kumar">
+                  <div aria-hidden="true">
+                    <div class="code-bar">
+                      <div class="dots"><i></i><i></i><i></i></div><span class="code-file">developer.js</span><span
+                        class="code-go">about.me →</span>
+                    </div>
+                    <div><span class="kw">const</span> dev = {</div>
+                    <div class="indent"><span class="prop">name</span>: <span class="str">'Gaurav Kumar'</span>,</div>
+                    <div class="indent"><span class="prop">role</span>: <span class="str">'Frontend Developer'</span>,
+                    </div>
+                    <div class="indent"><span class="prop">company</span>: <span class="str">'Netling Digital'</span>,
+                    </div>
+                    <div class="indent"><span class="prop">experience</span>: <span class="str">'3 years'</span>,</div>
+                    <div class="indent"><span class="prop">core</span>: [<span class="str">'HTML5'</span>, <span
+                        class="str">'CSS3'</span>, <span class="str">'JavaScript'</span>],</div>
+                    <div class="indent"><span class="prop">styling</span>: [<span class="str">'Sass'</span>, <span
+                        class="str">'Bootstrap'</span>, <span class="str">'Tailwind'</span>],</div>
+                    <div class="indent"><span class="prop">frameworks</span>: [<span class="str">'React.js'</span>,
+                      <span class="str">'Vue.js'</span>, <span class="str">'jQuery'</span>],
+                    </div>
+                    <div class="indent"><span class="prop">tools</span>: [<span class="str">'Git'</span>, <span
+                        class="str">'GitHub'</span>, <span class="str">'REST APIs'</span>],</div>
+                    <div class="indent"><span class="prop">projects</span>: <span class="val">18</span>,</div>
+                    <div class="indent"><span class="prop">available</span>: <span class="val">true</span>,</div>
+                    <div>};</div>
+                  </div>
+                </a>
+                <!-- <div class="score-card">
+                    <h3>Lighthouse score</h3>
+                    <ul class="bars" aria-hidden="true">
+                      <li style="height: 100%"></li>
+                      <li style="height: 96%"></li>
+                      <li style="height: 100%"></li>
+                      <li style="height: 92%"></li>
+                    </ul>
+                    <ul class="labels">
+                      <li>Perf</li>
+                      <li>A11y</li>
+                      <li>SEO</li>
+                      <li>Best</li>
+                    </ul>
+                  </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- </banner>  -->
+      <div class="skills-marquee" role="region" aria-label="Skills">
+        <div class="marquee-row">
+          <div class="marquee-track">
+            <ul>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>HTML5<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>CSS3<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>JavaScript<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>jQuery<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Bootstrap<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Sass<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Tailwind<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>React<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Vue<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>WordPress<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Git<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>GitHub<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>RestAPI<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Responsive<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>A11y<span aria-hidden="true"> /&gt;</span></li>
+            </ul>
+            <ul aria-hidden="true">
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>HTML5<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>CSS3<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>JavaScript<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>jQuery<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Bootstrap<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Sass<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Tailwind<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>React<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Vue<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>WordPress<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Git<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>GitHub<span aria-hidden="true"> /&gt;</span></li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>RestAPI<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>Responsive<span aria-hidden="true"> /&gt;</span>
+              </li>
+              <li class="code-tag"><span aria-hidden="true">&lt;</span>A11y<span aria-hidden="true"> /&gt;</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- </hero-screen> -->
+
+    <!-- <content>  -->
+    <div class="content">
+      <!-- section -->
+      <div class="section work" id="work">
+        <div class="container">
+          <div class="section-head">
+            <h2>Projects</h2>
+          </div>
+          <div class="row row-gap-4" id="project-grid">
+            <div class="col-lg-4 col-md-6">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">E-commerce</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image1.png" alt="LaadDirect website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>LaadDirect</h3>
+                <p>Dutch online store for EV charging stations, with product pages, installation services and an advice
+                  tool to help buyers choose the right charger.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://laaddirect.nl/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">International organisation</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image2.png" alt="INTDC website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>INTDC</h3>
+                <p>Bilingual (Arabic / English) website for the International Dates Council, an international
+                  partnership for the date-palm
+                  sector, with council news, member states and media.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">RTL / Bilingual</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://intdc.org/en/" target="_blank" rel="noopener">Live website
+                  ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">IT consulting</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image3.png" alt="Lean Dynamics website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>Lean Dynamics</h3>
+                <p>UAE digital-transformation firm offering Microsoft, Salesforce and HaloITSM implementation,
+                  automation and AI, and managed services for enterprises.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://leandynamics.ae/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Senior living</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image4.png" alt="The Hawthorns website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>The Hawthorns</h3>
+                <p>Retirement-living operator with apartments to rent across four UK villages, offering trial stays,
+                  brochure requests and enquiry forms.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://www.hawthornsretirement.co.uk/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">PR &amp; marketing</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image5.png" alt="Pilkington Communications website screenshot"
+                      loading="lazy" />
+                  </div>
+                </div>
+                <h3>Pilkington Communications</h3>
+                <p>Northamptonshire PR and marketing agency for charities and not-for-profits, with service packages,
+                  testimonials, a resource hub and news.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://pilkington-comms.co.uk/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Manufacturing</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image6.png" alt="Schaller website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>Schaller</h3>
+                <p>Website for SCHALLER Solutions, an Austrian industrial supplier, presenting its product lines
+                  (including flat wafers for food producers), solutions and company story.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://schalleraustria.com/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Food brand</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image7.png" alt="Aleyna website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>Aleyna</h3>
+                <p>UK food brand showcasing its pepper and chilli product range, with links to buy at UK supermarkets
+                  and Amazon, plus a stockist enquiry.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://aleyna.uk/product-range/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Marketplace</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image8.png" alt="Bootverhuur.nl website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>Bootverhuur.nl</h3>
+                <p>Dutch platform listing boat, houseboat and water-activity rental providers across the Netherlands,
+                  with category pages and search.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://bootverhuur.nl/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Tax &amp; audit</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image9.png" alt="PKF Salzburg website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>PKF Salzburg</h3>
+                <p>Salzburg tax advisory and audit firm in the PKF network, presenting tax, accounting, audit and
+                  consulting services in English and German.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">WPML</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://www.pkf-roesslhuber.at/en/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Real estate</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image10.png" alt="LIVING DELUXE website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>LIVING DELUXE</h3>
+                <p>Austrian luxury real estate agency listing exclusive properties at Wörthersee, Vienna, Kitzbühel and
+                  Munich, in English and German.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">Multilingual</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://www.livingdeluxe.com/en/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">E-commerce</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image11.png" alt="BdJ Imports website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>BdJ Imports</h3>
+                <p>Dutch online store and dealer supplier for quad/ATV, karting, scooter and bike parts and accessories,
+                  with catalogue, cart and customer accounts.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">Magento</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://www.bdj-imports.com/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Investment</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image12.png" alt="Scirtari Capital website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>Scirtari Capital</h3>
+                <p>Rotterdam-based holding company investing in digital, technology, media and entertainment businesses,
+                  presenting its portfolio and investor contact.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://scirtari.com/" target="_blank" rel="noopener">Live website
+                  ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Publishing</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image13.png" alt="BC Publishing website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>BC Publishing</h3>
+                <p>Sydney publisher of plain-English books on breast cancer and recovery, with book pages, author
+                  profiles, videos and a shop.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://bcpublish.com/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Events</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image14.png" alt="MD Presents website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>MD Presents</h3>
+                <p>Australian events company producing touring exhibitions, live entertainment and brand activations,
+                  with a What’s On listing of current shows.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://mdpresents.com/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Disability services</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image15.png" alt="My Connectability website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>My Connectability</h3>
+                <p>Newcastle (Australia) NDIS provider of disability and mental-health support, with service pages,
+                  consultation booking and referral forms.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://myconnectability.com.au/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Health &amp; wellness</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image16.png" alt="Burnactiv website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>Burnactiv</h3>
+                <p>Dutch sales site for a weight-management supplement, with an interactive quiz funnel, ingredient
+                  info, reviews and direct ordering in Dutch and German.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">WPML</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://burnactiv.com/" target="_blank" rel="noopener">Live
+                  website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Furniture</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image17.png" alt="RV Design B.V. website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>RV Design B.V.</h3>
+                <p>Breda-based furniture brand presenting dining tables, lounge furniture and cabinets, with
+                  collections, a table configurator and showroom info in four languages.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">Astro</li>
+                  <li class="pill pill--glass">Multilingual</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://www.ronaldverdultdesign.nl/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 project-extra">
+              <div class="card1 tile--violet s8">
+                <span class="pill mb-3">Construction</span>
+                <div class="browser">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="view">
+                    <img src="./assets/images/image18.png" alt="BouwGeregeld website screenshot" loading="lazy" />
+                  </div>
+                </div>
+                <h3>BouwGeregeld</h3>
+                <p>Dutch renovation and finishing contractor offering plastering, tiling, carpentry and renovation, with
+                  a multi-step free-inspection request form.</p>
+                <ul class="list mb-3">
+                  <li class="pill pill--glass">WordPress</li>
+                  <li class="pill pill--glass">HTML5</li>
+                  <li class="pill pill--glass">CSS3</li>
+                  <li class="pill pill--glass">JavaScript (ES6+)</li>
+                  <li class="pill pill--glass">jQuery</li>
+                  <li class="pill pill--glass">Sass</li>
+                  <li class="pill pill--glass">Git</li>
+                </ul>
+                <a class="btn btn--sun btn--sm" href="https://bouwgeregelstg.wpenginepowered.com/" target="_blank"
+                  rel="noopener">Live website ↗</a>
+              </div>
+            </div>
+            <div class="col-12 text-center more-wrap">
+              <button type="button" class="btn btn--ghost" id="toggle-projects" aria-controls="project-grid"
+                aria-expanded="false" hidden>
+                View more projects <span class="more-count"></span>
+              </button>
+            </div>
+            <div class="col-12">
+              <div class="card1 tile--sky s7">
+                <div>
+                  <span class="pill pill--dark">Next up</span>
+                  <h3>Your next <span class="grad-text">project?</span></h3>
+                  <p>
+                    I’m available for full-time roles and freelance work
+                    starting next month.
+                  </p>
+                </div>
+                <div>
+                  <a class="btn btn--sun" href="#contact">Start a conversation →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /section -->
+
+      <!-- section -->
+      <div class="section about" id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2>About</h2>
+          </div>
+          <div class="row row-gap-4">
+            <div class="col-lg-6">
+              <div class="box h-100">
+                <!-- <div class="avatar">Your photo</div> -->
+                <div>
+                  <h3>Hi, I’m Gaurav Kumar.</h3>
+                  <p>
+                    Frontend Developer with 2+ years of professional
+                    experience building responsive web applications and
+                    interactive user interfaces using HTML, CSS, JavaScript,
+                    jQuery, Bootstrap, Sass and Tailwind. Experienced in
+                    developing frontend features from scratch, maintaining
+                    existing applications, and implementing responsive
+                    designs. Hands-on experience with React.js and Vue.js,
+                    with a focus on clean, reusable, and user-friendly
+                    interfaces.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="box years mb-4">
+                <strong>3</strong><span>years shipping<br />production UI</span>
+              </div>
+              <div class="box toolbox">
+                <h3>Skills</h3>
+                <ul class="list">
+                  <li class="pill pill--dark">HTML5</li>
+                  <li class="pill pill--dark">CSS3</li>
+                  <li class="pill pill--dark">JavaScript (ES6+)</li>
+                  <li class="pill pill--dark">jQuery</li>
+                  <li class="pill pill--dark">Bootstrap</li>
+                  <li class="pill pill--dark">Sass</li>
+                  <li class="pill pill--dark">Tailwind</li>
+                  <li class="pill pill--dark">React.js</li>
+                  <li class="pill pill--dark">Vue.js</li>
+                  <li class="pill pill--dark">Git</li>
+                  <li class="pill pill--dark">GitHub</li>
+                  <li class="pill pill--dark">REST APIs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /section -->
+
+      <!-- section -->
+      <div class="section experience" id="experience">
+        <div class="container">
+          <div class="section-head">
+            <h2>Where I’ve worked</h2>
+          </div>
+          <div class="timeline">
+            <div class="job">
+              <time>June 2024 – Present</time>
+              <div>
+                <h3>Netling Digital Pvt. Ltd | Front-End Developer</h3>
+                <ul>
+                  <li>
+                    Built 10+ client websites from scratch, turning business
+                    requirements and design concepts into responsive,
+                    user-friendly web interfaces using HTML, CSS, JavaScript,
+                    jQuery, Bootstrap, and Sass.
+                  </li>
+                  <li>
+                    Developed interactive UI features and dynamic client-side
+                    functionality using JavaScript and jQuery to enhance user
+                    experience and application usability.
+                  </li>
+                  <li>
+                    Developed new features and maintained a Vue.js web
+                    application that enables service teams to search, compare,
+                    and analyze products, assess repair or replacement
+                    eligibility, and provide after-sales support to clients.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="job">
+              <time>Oct 2023 – Jan 2024</time>
+              <div>
+                <h3>EZBIZ Technologies Pvt. Ltd | React Internship</h3>
+                <ul>
+                  <li>
+                    Developed user interfaces and reusable components for an
+                    e-commerce admin dashboard using React.js and Bootstrap.
+                  </li>
+                  <li>
+                    Integrated REST APIs to implement CRUD operations, form
+                    handling and validation, and data filtering and search
+                    functionality
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /section -->
+
+      <!-- section -->
+      <div class="section contact" id="contact">
+        <div class="container">
+          <div class="box text-center position-relative">
+            <div class="spin-badge">
+              <svg viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Available for work">
+                <defs>
+                  <path id="circle" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0" />
+                </defs>
+                <text font-size="11" font-weight="700" fill="currentColor">
+                  <!-- two copies, fitted exactly to the circle (2πr ≈ 364) so the loop never overlaps -->
+                  <textPath href="#circle" textLength="362" lengthAdjust="spacing">AVAILABLE FOR WORK • AVAILABLE FOR
+                    WORK •</textPath>
+                </text>
+              </svg>
+            </div>
+            <h2>Let’s make<br />something <em>great.</em></h2>
+            <a class="btn btn--sun" href="mailto:gauravkumar02418@gmail.com">gauravkumar02418@<wbr />gmail.com</a>
+            <div class="links">
+              <a href="https://github.com/gauravk010" target="_blank" rel="noopener">GitHub</a><a
+                href="https://www.linkedin.com/in/gaurav-kumar-815004153" target="_blank" rel="noopener">LinkedIn</a><a
+                href="./assets/PDF/Gaurav_Kumar_Resume.pdf" download>Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /section -->
+    </div>
+    <!-- /content  -->
+    <footer>© 2026 Gaurav Kumar</footer>
+  </div>
+
+  <script src="./assets/Js/popper.min.js"></script>
+  <script src="./assets/Js/bootstrap.min.js"></script>
+  <script>
+    // Mobile menu toggle
+    (function () {
+      var nav = document.getElementById("main-navigation");
+      var btn = nav && nav.querySelector(".menu-toggle");
+      if (!btn) return;
+      function setOpen(open) {
+        nav.classList.toggle("is-open", open);
+        btn.setAttribute("aria-expanded", open);
+        btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      }
+      btn.addEventListener("click", function () { setOpen(!nav.classList.contains("is-open")); });
+      nav.querySelectorAll(".menu a").forEach(function (a) { a.addEventListener("click", function () { setOpen(false); }); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+    })();
+  </script>
+  <script>
+    // Show the first 6 projects; reveal the rest on demand.
+    (function () {
+      var grid = document.getElementById("project-grid");
+      var btn = document.getElementById("toggle-projects");
+      if (!grid || !btn) return;
+      var extras = grid.querySelectorAll(".project-extra");
+      if (!extras.length) return;
+      var label = btn.firstChild;
+      var count = btn.querySelector(".more-count");
+      count.textContent = "(" + extras.length + ")";
+      grid.classList.add("is-collapsed");
+      btn.hidden = false;
+      btn.addEventListener("click", function () {
+        var open = grid.classList.toggle("is-collapsed") === false;
+        btn.setAttribute("aria-expanded", open);
+        label.textContent = open ? "Show less " : "View more projects ";
+        count.textContent = open ? "" : "(" + extras.length + ")";
+        if (open) {
+          extras[0].scrollIntoView({ behavior: "smooth", block: "start" });
+        } else {
+          document.getElementById("work").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>
